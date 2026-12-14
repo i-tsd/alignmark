@@ -1,0 +1,6 @@
+chr1	alignmark	transcript	1	80	.	+	.	gene_id "g1"; transcript_id "tx1"; transcript_biotype "protein_coding";
+chr1	alignmark	exon	1	40	.	+	.	gene_id "g1"; transcript_id "tx1"; exon_number "1";
+chr1	alignmark	exon	61	80	.	+	.	gene_id "g1"; transcript_id "tx1"; exon_number "2";
+chr1	alignmark	five_prime_utr	1	10	.	+	.	gene_id "g1"; transcript_id "tx1";
+chr1	alignmark	CDS	11	40	.	+	0	gene_id "g1"; transcript_id "tx1";
+chr1	alignmark	three_prime_utr	61	80	.	+	.	gene_id "g1"; transcript_id "tx1";

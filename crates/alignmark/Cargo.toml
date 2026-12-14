@@ -1,0 +1,23 @@
+[package]
+name = "alignmark"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+readme.workspace = true
+description = "Evaluate RNA alignments against known truth and simulate RNA reads"
+keywords = ["bioinformatics", "rna-seq", "alignment", "benchmark", "simulation"]
+
+[[bin]]
+name = "alignmark"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+rayon.workspace = true
+rust-htslib.workspace = true
+annotate_lib.workspace = true
+flate2 = "1"

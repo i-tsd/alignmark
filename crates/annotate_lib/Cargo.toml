@@ -1,0 +1,19 @@
+[package]
+name = "annotate_lib"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Internal annotation and indexed-FASTA support for alignmark"
+publish = false
+
+[dependencies]
+anyhow = "1.0"
+rust-htslib.workspace = true
+rayon = { workspace = true }
+serde = { version = "1.0", features = ["derive"] }
+coitrees = "0.4"
+flate2 = "1.0"
+noodles-core = "0.19"
+noodles-gff = "0.55"
+noodles-gtf = "0.50"
